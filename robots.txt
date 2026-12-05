@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junioramaral.com.br/sitemap.xml
